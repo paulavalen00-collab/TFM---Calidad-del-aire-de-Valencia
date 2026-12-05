@@ -20,7 +20,7 @@ Analizar la situación ambiental de Valencia respecto a los objetivos fijados pa
 |---|---|---|
 | Agencia Europea de Medio Ambiente (EEA) | Calidad del aire | Parquet |
 | Generalitat Valenciana (GVA) | Meteorología | Parquet |
-| Hugging Face | Tráfico (espiras) | CSV |
+| Hugging Face | Tráfico (espiras) | Parquet |
 | Ayuntamiento de Valencia | Sonómetros (redes DipuVal, HOPU, Ruzafa y ZAS) | CSV |
 | Portal de datos abiertos de Valencia | Distritos y espacios verdes | GeoJSON |
 | Ayuntamiento de Valencia | Población por distrito | CSV |
