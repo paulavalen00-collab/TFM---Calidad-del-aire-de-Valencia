@@ -56,7 +56,7 @@ Los notebooks están organizados siguiendo los apartados del capítulo 6 de la m
   
 - **04_analisis_ruido**: distancia a los objetivos de calidad acústica y patrones temporales y espaciales del ruido.
   
-- **05_modelos**: modelos predictivos de calidad del aire y tráfico, hasta 2030 y a 24 horas.
+- **05_modelos**: modelos predictivos de calidad del aire, tráfico y ruido, hasta 2030 y a 24 horas.
   
 - **06_visualizacion_powerbi**: informe interactivo de Power BI. Por su tamaño, el archivo `.pbix` se publica en el [release de la entrega](https://github.com/paulavalen00-collab/TFM---Calidad-del-aire-de-Valencia/releases/tag/v1.0).
 
